@@ -19,4 +19,4 @@ This project features a fully functional interface capable of handling basic ari
 
 ## ⚙️ How to Run Locally   
 1. *Open the project:*
-   Double-click the index.html file to open and use it directly in any web browser.
+   Double-click the calculator.html file to open and use it directly in any web browser.
