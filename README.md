@@ -13,9 +13,8 @@ This project features a fully functional interface capable of handling basic ari
 * *CSS3:* Linked externally (style.css) to handle the visual presentation and button grids.
 
 ## 📂 Project Structure
-text
-├── index.html   # Main HTML file containing the calculator markup and logic.
-└── style.css    # External stylesheet for button styling and form layouts.
+├─calculator.html   # Main HTML file containing the calculator markup and logic.
+└─style.css         # External stylesheet for button styling and form layouts.
 
 
 ## ⚙️ How to Run Locally   
